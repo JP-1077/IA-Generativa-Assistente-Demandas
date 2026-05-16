@@ -1,0 +1,36 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+        "type": "Image",
+        "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/PolaisAI-header.jpg",
+        "size": "Stretch"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Como você quer continuar?",
+      "weight": "Bolder",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "Posso te ajudar a voltar ou começar novamente.",
+      "isSubtle": true,
+      "wrap": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "📌 Ir para o menu inicial",
+      "data": { "acao_fallback": "menu" }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "❌ Encerrar conversa",
+      "data": { "acao_fallback": "encerrar" }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

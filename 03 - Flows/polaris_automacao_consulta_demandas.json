@@ -1,0 +1,81 @@
+{
+  "flowName": "Fluxo_Processamento_Variaveis",
+  "trigger": {
+    "type": "CopilotAgent",
+    "name": "Quando um agente chama o fluxo"
+  },
+  "actions": [
+    {
+      "step": 1,
+      "type": "SharePoint.GetItem",
+      "name": "Obter item",
+      "description": "Busca dados do SharePoint"
+    },
+    {
+      "step": 2,
+      "type": "Variable.Initialize",
+      "name": "Inicializar variável 8",
+      "variable": "var8"
+    },
+    {
+      "step": 3,
+      "type": "Variable.Set",
+      "name": "Definir variável 8",
+      "variable": "var8"
+    },
+    {
+      "step": 4,
+      "type": "Variable.Initialize",
+      "name": "Inicializar variável 4",
+      "variable": "var4"
+    },
+    {
+      "step": 5,
+      "type": "Variable.Set",
+      "name": "Definir variável 4",
+      "variable": "var4"
+    },
+    {
+      "step": 6,
+      "type": "Variable.Initialize",
+      "name": "Inicializar variável 5",
+      "variable": "var5"
+    },
+    {
+      "step": 7,
+      "type": "Variable.Set",
+      "name": "Definir variável 5",
+      "variable": "var5"
+    },
+    {
+      "step": 8,
+      "type": "Variable.Initialize",
+      "name": "Inicializar variável 6",
+      "variable": "var6"
+    },
+    {
+      "step": 9,
+      "type": "Variable.Set",
+      "name": "Definir variável 6",
+      "variable": "var6"
+    },
+    {
+      "step": 10,
+      "type": "Variable.Initialize",
+      "name": "Inicializar variável 7",
+      "variable": "var7"
+    },
+    {
+      "step": 11,
+      "type": "Variable.Set",
+      "name": "Definir variável 7",
+      "variable": "var7"
+    },
+    {
+      "step": 12,
+      "type": "Copilot.Response",
+      "name": "Responder ao agente",
+      "description": "Retorna dados processados"
+    }
+  ]
+}

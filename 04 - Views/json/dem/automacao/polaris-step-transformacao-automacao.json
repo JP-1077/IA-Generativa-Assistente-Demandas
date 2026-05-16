@@ -1,0 +1,91 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+          {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 3 de 5",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Qual é o objetivo dessa Base de Dados?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Descrição resumida do que o processo automatizado deve realizar.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "💡 **Prompt de exemplo:**",
+          "size": "Small",
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "_'A automação será responsável por atualizar diariamente os dados de vendas no dashboard. O processo inicia automaticamente às 2h da manhã, quando os dados são extraídos do CRM. Em seguida, ocorre a transformação dos dados (remoção de duplicidades, padronização de campos e cálculo de métricas). Após isso, os dados são carregados no data warehouse e atualizam o dashboard. Caso ocorra algum erro durante o processo, um alerta deve ser enviado para o time de BI por e-mail e Slack. O objetivo é garantir que os dados estejam sempre atualizados e confiáveis sem intervenção manual.'_",
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "resposta_coleta_dados",
+      "placeholder": "Digite aqui a descrição desta automação...",
+      "isMultiline": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "etapa": "passo_1"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

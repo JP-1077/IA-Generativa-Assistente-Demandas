@@ -1,0 +1,90 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 5 de 5",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Qual a frequência desejada para execução do processo?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Selecione a opção que melhor descreve qual deve ser a frequência de execução da automação.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        },
+        {
+          "type": "Input.ChoiceSet",
+          "id": "inconsistencyType",
+          "style": "expanded",
+          "spacing": "Large",
+          "value": "erro_dados",
+          "choices": [
+            {
+              "title": "Diária",
+              "value": "Banco_dados"
+            },
+            {
+              "title": "Semanal",
+              "value": "Excel"
+            },
+            {
+              "title": "Mensal",
+              "value": "Power_BI"
+            },
+            {
+              "title": "Sob Demanda",
+              "value": "GCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "action": "submit-inconsistency-step",
+        "step": "step-2"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

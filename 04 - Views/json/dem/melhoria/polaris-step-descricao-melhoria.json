@@ -1,0 +1,91 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+          {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 2 de 2",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Descreva detalhadamente a melhoria que deve ser inserida no Dashboard?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Informe os detalhes do que precisa ser ajustado ou adicionado ao dashboard.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "💡 **Prompt de exemplo:**",
+          "size": "Small",
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "_'Queremos adicionar uma análise de retenção de clientes que hoje não existe no dashboard. A melhoria deve incluir um gráfico de coorte mostrando a retenção ao longo dos meses após a aquisição. Também precisamos de um indicador resumo com taxa de retenção em 30, 60 e 90 dias.'_",
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "resposta_descricao_melhoria",
+      "placeholder": "Digite aqui a melhoria que precisa ser inserida no dashboard...",
+      "isMultiline": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "etapa": "passo_2"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

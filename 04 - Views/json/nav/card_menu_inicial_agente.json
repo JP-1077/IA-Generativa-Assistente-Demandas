@@ -1,0 +1,78 @@
+{
+    "$schema": "https://adaptivecards.io/schemas/adaptive-card.json",
+    "type": "AdaptiveCard",
+    "version": "1.5",
+    "body": [
+        {
+            "type": "Image",
+            "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/PolaisAI-header.jpg",
+            "size": "Stretch"
+        },
+        {
+            "type": "Container",
+            "items": [
+                {
+                    "type": "TextBlock",
+                    "text": "Assistente de Demandas | Polaris AI",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "color": "Accent",
+                    "horizontalAlignment": "Center",
+                    "wrap": true,
+                    "spacing": "Large"
+                },
+                {
+                    "type": "TextBlock",
+                    "text": "Olá! 👋 Eu sou o Assistente de Abertura de Demandas da Equipe Polaris",
+                    "horizontalAlignment": "Center",
+                    "spacing": "Medium",
+                    "size": "Medium",
+                    "weight": "Bolder",
+                    "wrap": true
+                },
+                {
+                    "type": "TextBlock",
+                    "text": "Estou aqui para agilizar a abertura de suas solicitações e esclarecer processos da equipe de forma rápida e intuitiva.",
+                    "isSubtle": true,
+                    "wrap": true,
+                    "horizontalAlignment": "Center",
+                    "spacing": "Small"
+                },
+                {
+                    "type": "TextBlock",
+                    "text": "Como posso te ajudar hoje?",
+                    "size": "Medium",
+                    "weight": "Bolder",
+                    "color": "Accent",
+                    "horizontalAlignment": "Center",
+                    "spacing": "ExtraLarge"
+                },
+                {
+                    "type": "Input.ChoiceSet",
+                    "id": "tipoAtendimento",
+                    "style": "expanded",
+                    "choices": [
+                        {
+                            "title": "📌 Solicitar uma demanda",
+                            "value": "nova_demanda"
+                        },
+                        {
+                            "title": "❓ Consultar uma Demanda",
+                            "value": "consultar_demanda"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "Action.Submit",
+            "title": "Continuar",
+            "id": "continuar_fluxo",
+            "data": {
+                "acao": "continuar"
+            }
+        }
+    ]
+}

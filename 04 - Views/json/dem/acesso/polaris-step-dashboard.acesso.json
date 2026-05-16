@@ -1,0 +1,91 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+          {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 3 de 3",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Qual o nome do Dashboard que ele deseja obter acesso?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Informe o nome exato do dashboard junto com o seu link para que possamos localizar e implementar as melhorias solicitadas.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "💡 **Prompt de exemplo:**",
+          "size": "Small",
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "_'Nome: Dashboard de Performance de Marketing Link: https://lookerstudio.google.com/reporting/abc123. Esse é o dashboard principal usado pelo time de marketing para acompanhamento semanal.'_",
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "resposta_coleta_dados",
+      "placeholder": "Digite aqui o nome do dashboard...",
+      "isMultiline": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "etapa": "passo_1"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

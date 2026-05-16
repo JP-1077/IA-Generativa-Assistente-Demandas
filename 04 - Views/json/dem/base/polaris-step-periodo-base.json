@@ -1,0 +1,86 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 2 de 3",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Qual é o período de tempo que deve ser considerado para fazer o levantamento dos Dados?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Informe o intervalo de tempo necessário, como últimos 6 meses, últimos 12 meses e etc.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        },
+        {
+          "type": "Input.ChoiceSet",
+          "id": "inconsistencyType",
+          "style": "expanded",
+          "spacing": "Large",
+          "value": "erro_dados",
+          "choices": [
+            {
+              "title": "3 Meses",
+              "value": "3_meses"
+            },
+            {
+              "title": "6 Meses",
+              "value": "6_meses"
+            },
+            {
+              "title": "13 Meses ",
+              "value": "13_meses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "action": "submit-inconsistency-step",
+        "step": "step-2"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

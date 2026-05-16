@@ -1,0 +1,86 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 2 de 5",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Qual a origem dos dados?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Selecione a opção que melhor descreve o problema no dashboard.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        },
+        {
+          "type": "Input.ChoiceSet",
+          "id": "inconsistencyType",
+          "style": "expanded",
+          "spacing": "Large",
+          "value": "erro_dados",
+          "choices": [
+            {
+              "title": "Banco de Dados",
+              "value": "banco_dados"
+            },
+            {
+              "title": "Planilha Excel",
+              "value": "planilha_excel"
+            },
+            {
+              "title": "One Drive",
+              "value": "one_drive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "action": "submit-inconsistency-step",
+        "step": "step-2"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

@@ -1,0 +1,106 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Resumo da Solicitação 📋",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Tudo pronto! Revise os detalhes abaixo para garantirmos que a IA tenha o contexto perfeito para o desenvolvimento.",
+          "isSubtle": true,
+          "wrap": true,
+          "horizontalAlignment": "Center",
+          "spacing": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "FactSet",
+          "facts": [
+            {
+              "title": "🎯 <nome_campo>",
+              "value": "<variavel>"
+            },
+            {
+              "title": "📊 <nome_campo>",
+              "value": "<variavel>"
+            },
+            {
+              "title": "👥 <nome_campo>",
+              "value": "<variavel>"
+            },
+            {
+              "title": "🔌 <nome_campo>",
+              "value": "<variavel>"
+            },
+            {
+              "title": "⚠️ <nome_campo>",
+              "value": "<variavel>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "As informações acima estão corretas?",
+      "weight": "Bolder",
+      "horizontalAlignment": "Center",
+      "spacing": "Large"
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Medium"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "🚀 Sim, Confirmar demanda",
+      "style": "positive",
+      "data": {
+        "action": "finalize-demand",
+        "status": "approved"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "✏️ Ajustar Detalhes",
+      "data": {
+        "action": "edit-demand",
+        "status": "needs-change"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "❌ Cancelar",
+      "data": {
+        "action": "edit-demand",
+        "status": "Cancelar"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

@@ -1,0 +1,93 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 4 de 4",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Faça uma descrição detalhada deste Dashboard",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Explique o que o dashboard deve mostrar, como será usado e quais os resultados esperados.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "bleed": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "💡 **Dica de exemplo:**",
+          "size": "Small",
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "_'O dashboard terá uma visão executiva simples na primeira tela, com poucos KPIs e cores indicando performance. O usuário poderá explorar detalhes com gráficos interativos e filtros.'_",
+          "wrap": true,
+          "size": "Small",
+          "fontType": "Monospace"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "descricao_dashboard",
+      "placeholder": "Digite aqui a descrição detalhada...",
+      "isMultiline": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "✅ Confirmar Envio da Demanda",
+      "style": "positive",
+      "data": {
+        "action": "submit-final-demand",
+        "step": "step-4-final"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

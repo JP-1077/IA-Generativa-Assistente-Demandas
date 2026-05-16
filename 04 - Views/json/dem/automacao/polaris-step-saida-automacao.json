@@ -1,0 +1,90 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+      "size": "Stretch"
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Assistente de Demandas Polaris 🚀",
+          "size": "ExtraLarge",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "📌 Passo 4 de 5",
+          "weight": "Bolder",
+          "isSubtle": true,
+          "spacing": "Medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Para onde os dados devem ser enviados?",
+          "size": "Large",
+          "color": "Accent",
+          "wrap": true,
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Selecione a opção que melhor descreve qual deve ser a saída da automação solicitada.",
+          "isSubtle": true,
+          "wrap": true,
+          "size": "Small"
+        },
+        {
+          "type": "Input.ChoiceSet",
+          "id": "inconsistencyType",
+          "style": "expanded",
+          "spacing": "Large",
+          "value": "erro_dados",
+          "choices": [
+            {
+              "title": "Banco de Dados",
+              "value": "Banco_dados"
+            },
+            {
+              "title": "Excel",
+              "value": "Excel"
+            },
+            {
+              "title": "Power BI",
+              "value": "Power_BI"
+            },
+            {
+              "title": "GCP (Google Cloud Platform) Tabela no BigQuery",
+              "value": "GCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Image",
+      "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+      "size": "Stretch",
+      "spacing": "Large"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Próximo Passo ➡️",
+      "style": "positive",
+      "data": {
+        "action": "submit-inconsistency-step",
+        "step": "step-2"
+      }
+    }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+
+    {
+        "type": "Image",
+        "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/PolaisAI-header.jpg",
+        "size": "Stretch"
+    },
+    
+    { "type": "TextBlock", "text": "Como foi sua experiência?", "weight": "Bolder", "size": "Medium", "wrap": true },
+    { "type": "TextBlock", "text": "Sua resposta ajuda a melhorar o assistente.", "isSubtle": true, "wrap": true },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "csat",
+      "style": "expanded",
+      "choices": [
+        { "title": "⭐ 1", "value": "one" },
+        { "title": "⭐⭐ 2", "value": "two" },
+        { "title": "⭐⭐⭐ 3", "value": "three" },
+        { "title": "⭐⭐⭐⭐ 4", "value": "four" },
+        { "title": "⭐⭐⭐⭐⭐ 5", "value": "five" }
+      ]
+    }
+  ],
+  "actions": [
+    { "type": "Action.Submit", "title": "Enviar", "style": "positive" },
+    { "type": "Action.Submit", "title": "Pular", "data": { "csat": "skip" } }
+  ],
+  "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

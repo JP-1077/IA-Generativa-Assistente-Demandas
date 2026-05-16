@@ -1,0 +1,51 @@
+{
+  "flowName": "Fluxo_Criacao_Tarefa_e_Registro",
+  "trigger": {
+    "type": "CopilotAgent",
+    "name": "Quando um agente chama o fluxo"
+  },
+  "actions": [
+    {
+      "step": 1,
+      "type": "SharePoint.CreateItem",
+      "name": "Criar item",
+      "description": "Cria registro inicial no SharePoint"
+    },
+    {
+      "step": 2,
+      "type": "Planner.CreateTask",
+      "name": "Criar uma tarefa",
+      "description": "Cria tarefa no Planner"
+    },
+    {
+      "step": 3,
+      "type": "Planner.GetTaskDetails",
+      "name": "Obter detalhes da tarefa",
+      "description": "Recupera dados detalhados da tarefa criada"
+    },
+    {
+      "step": 4,
+      "type": "SharePoint.UpdateItem",
+      "name": "Atualizar item",
+      "description": "Atualiza item com dados da tarefa"
+    },
+    {
+      "step": 5,
+      "type": "Planner.UpdateTask",
+      "name": "Atualizar detalhes da tarefa",
+      "description": "Atualiza propriedades adicionais da tarefa"
+    },
+    {
+      "step": 6,
+      "type": "Teams.PostMessage",
+      "name": "Postar cartão em um chat ou canal",
+      "description": "Envia notificação no Teams"
+    },
+    {
+      "step": 7,
+      "type": "Copilot.Response",
+      "name": "Responder ao agente",
+      "description": "Retorna resultado para o agente"
+    }
+  ]
+}

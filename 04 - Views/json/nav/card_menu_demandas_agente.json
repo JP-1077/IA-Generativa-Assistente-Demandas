@@ -1,0 +1,79 @@
+{
+    "type": "AdaptiveCard",
+    "version": "1.5",
+    "body": [
+        {
+            "type": "Image",
+            "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/header.jpg",
+            "size": "Stretch"
+        },
+        {
+            "type": "Container",
+            "items": [
+                {
+                    "type": "TextBlock",
+                    "text": "Assistente de Demandas Polaris 🚀",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "color": "Accent",
+                    "horizontalAlignment": "Center",
+                    "wrap": true
+                },
+                {
+                    "type": "TextBlock",
+                    "text": "Determine qual é o tipo de demanda que você deseja solicitar!",
+                    "isSubtle": true,
+                    "wrap": true,
+                    "horizontalAlignment": "Center",
+                    "spacing": "Small"
+                },
+                {
+                    "type": "Input.ChoiceSet",
+                    "id": "tipodemanda",
+                    "style": "expanded",
+                    "spacing": "Medium",
+                    "choices": [
+                        {
+                            "title": "📌 Novo Dashboard",
+                            "value": "nova_demanda"
+                        },
+                        {
+                            "title": "🎯 Melhoria",
+                            "value": "melhoria"
+                        },
+                        {
+                            "title": "‼️ Inconsistências",
+                            "value": "Inconsistências"
+                        },
+                        {
+                            "title": "🌐 Disponibilização de Bases",
+                            "value": "Bases"
+                        },
+                        {
+                            "title": "📈 Automação de Processos",
+                            "value": "automacao"
+                        },
+                        {
+                            "title": "✅ Solicitação Acesso a POWER BI",
+                            "value": "acesso"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/img/FLOOTER.png",
+            "size": "Stretch",
+            "spacing": "Medium"
+        }
+    ],
+    "actions": [
+        {
+            "type": "Action.Submit",
+            "title": "Continuar",
+            "style": "positive"
+        }
+    ],
+    "$schema": "https://adaptivecards.io/schemas/adaptive-card.json"
+}

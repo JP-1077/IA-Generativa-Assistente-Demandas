@@ -1,0 +1,111 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+      {
+            "type": "Image",
+            "url": "https://raw.githubusercontent.com/JP-1077/Sistema-para-Gerenciamento-de-Demandas-/refs/heads/main/PolaisAI-header.jpg",
+            "size": "Stretch"
+      },
+    {
+      "type": "Container",
+      "spacing": "Medium",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Informativo de Nova Demanda",
+          "size": "Large",
+          "weight": "Bolder",
+          "color": "Accent",
+          "horizontalAlignment": "Center"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Olá! Equipe Polaris",
+          "weight": "Bolder",
+          "color": "Accent",
+          "wrap": true,
+          "horizontalAlignment": "Center",
+          "spacing": "Small"
+        },
+        {
+          "type": "TextBlock",
+          "text": "🚨 Uma Nova Demanda foi Registrada 🚨",
+          "weight": "Bolder",
+          "color": "default",
+          "wrap": true,
+          "horizontalAlignment": "Center",
+          "spacing": "Small"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "Uma nova solicitação chegou e já está na fila de triagem.\nDesta forma, a nossa próxima etapa é avaliar as informações recebidas para compreendermos o pedido e encontrar a melhor solução.",
+      "wrap": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "ID da Solicitação:",
+          "value": ""
+        }
+      ],
+      "spacing": "Medium"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Resumo da Solicitação",
+      "size": "Medium",
+      "weight": "Bolder",
+      "color": "Accent",
+      "wrap": true,
+      "horizontalAlignment": "Center",
+      "spacing": "Medium"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Principais detalhes registrados no sistema:",
+      "wrap": true,
+      "horizontalAlignment": "Center",
+      "spacing": "Small"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Nome do Solicitante:",
+          "value": ""
+        },
+        {
+          "title": "Tipo da Demanda:",
+          "value": ""
+        },
+        {
+          "title": "Data da Criação:",
+          "value": ""
+        },
+        {
+          "title": "Resumo:",
+          "value": ""
+        }
+      ],
+      "spacing": "Medium"
+    },
+    {
+      "type": "ActionSet",
+      "horizontalAlignment": "Center",
+      "spacing": "Large",
+      "actions": [
+        {
+          "type": "Action.OpenUrl",
+          "title": "Clique aqui para acessar a demanda",
+          "url": "https://planner.cloud.microsoft/webui/plan/SElh4-Z0t0OPAr0cldLW0WQAD_6x/view/board?tid=57b8c96e-ac2f-4d78-a149-f1fc6817d3c4"
+        }
+      ]
+    }
+  ]
+}
