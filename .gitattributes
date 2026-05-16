@@ -1,0 +1,6 @@
+*.css linguist-language=CSS
+*.py linguist-language=Python
+*.json linguist-language=JSON
+*.sql linguist-language=TSQL
+*.html linguist-language=html
+*.markdown linguist-language=Markdown
